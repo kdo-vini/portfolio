@@ -1,0 +1,187 @@
+@import "tailwindcss";
+
+@theme {
+  /* ── Light Luxury Palette ── */
+  --color-base-900: #faf9f6;
+  --color-base-800: #f3f1ec;
+  --color-base-700: #e8e4dd;
+  --color-base-600: #d6d0c6;
+  --color-base-500: #c4bcae;
+
+  --color-primary-400: #c9a84c;
+  --color-primary-500: #b8960f;
+  --color-primary-600: #a07d08;
+  --color-primary-700: #876a06;
+
+  --color-accent-400: #1a1a1a;
+  --color-accent-500: #2c2c2c;
+
+  --color-glass: rgba(255, 255, 255, 0.65);
+  --color-glass-strong: rgba(255, 255, 255, 0.82);
+  --color-glass-border: rgba(0, 0, 0, 0.06);
+
+  --color-text-primary: #1a1a1a;
+  --color-text-secondary: #5c574f;
+  --color-text-muted: #8a847a;
+
+  /* ── Typography ── */
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* ── Animations ── */
+  --animate-gradient: gradient-shift 8s ease infinite;
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-pulse-glow: pulse-glow 2s ease-in-out infinite;
+  --animate-fade-up: fade-up 0.6s ease-out forwards;
+}
+
+/* ── Keyframes ── */
+@keyframes gradient-shift {
+
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+@keyframes float {
+
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+
+  33% {
+    transform: translateY(-12px) rotate(1deg);
+  }
+
+  66% {
+    transform: translateY(6px) rotate(-1deg);
+  }
+}
+
+@keyframes pulse-glow {
+
+  0%,
+  100% {
+    opacity: 0.4;
+    box-shadow: 0 0 20px rgba(185, 150, 15, 0.08);
+  }
+
+  50% {
+    opacity: 1;
+    box-shadow: 0 0 40px rgba(185, 150, 15, 0.18);
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes blink {
+
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0;
+  }
+}
+
+.typing-cursor {
+  animation: blink 0.8s ease-in-out infinite;
+}
+
+/* ── Base ── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background-color: var(--color-base-900);
+  color: var(--color-text-primary);
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: rgba(185, 150, 15, 0.22);
+  color: #1a1a1a;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-base-800);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-base-600);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary-500);
+}
+
+/* ── Glassmorphism Utilities ── */
+.glass {
+  background: var(--color-glass);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--color-glass-border);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04), 0 4px 20px rgba(0, 0, 0, 0.03);
+}
+
+.glass-strong {
+  background: var(--color-glass-strong);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* ── Gradient Text ── */
+.gradient-text {
+  background: linear-gradient(135deg, var(--color-primary-500), var(--color-primary-400));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ── Gradient Background ── */
+.gradient-bg {
+  background: linear-gradient(-45deg,
+      var(--color-base-900),
+      var(--color-base-800),
+      #f0ece4,
+      var(--color-base-900));
+  background-size: 400% 400%;
+  animation: var(--animate-gradient);
+}
