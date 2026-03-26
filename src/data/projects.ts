@@ -21,8 +21,8 @@ export const projects: Project[] = [
         tags: ['SvelteKit', 'Supabase', 'Stripe', 'Node.js'],
         category: 'saas',
         gradient: 'linear-gradient(135deg, #7c3aed, #2563eb)',
-        liveUrl: 'https://techneia.com.br/pages/zelopdv.html',
-        repoUrl: 'https://github.com/kdo-vini',
+        liveUrl: 'https://zelopdv.com.br',
+        repoUrl: 'https://github.com/kdo-vini/zelopdv',
         highlights: [
             'Full inventory management with real-time stock tracking',
             'Credit system with customer balance tracking',
@@ -42,6 +42,8 @@ export const projects: Project[] = [
         category: 'saas',
         gradient: 'linear-gradient(135deg, #FFD700, #b39700)',
         liveUrl: 'https://midas.techneia.com.br/',
+        repoUrl: 'https://github.com/kdo-vini/midasai',
+
         highlights: [
             'AI-driven personal finance insights and tracking',
             'Premium black & gold luxury UI design',
