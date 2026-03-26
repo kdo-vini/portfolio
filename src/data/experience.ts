@@ -8,7 +8,7 @@ export interface TimelineEntry {
 
 export const experience: TimelineEntry[] = [
     {
-        year: 'Mar 2025 – Present',
+        year: 'Mar 2025 – Feb 2026',
         title: 'Cloud Support Analyst',
         company: 'Hyland Software',
         description:

@@ -83,17 +83,17 @@ export default function Navbar() {
             >
                 <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
                     {/* Logo */}
-                    <a
-                        href="#hero"
-                        onClick={(e) => {
-                            e.preventDefault();
-                            handleClick('#hero');
-                        }}
-                        className="text-xl font-bold tracking-tight"
-                    >
-                        <span className="gradient-text">vinicius</span>
-                        <span className="text-text-muted">.dev</span>
-                    </a>
+                        <a
+                            href="#hero"
+                            onClick={(e) => {
+                                e.preventDefault();
+                                handleClick('#hero');
+                            }}
+                            className="text-xl font-bold tracking-tight"
+                        >
+                            <span className="gradient-text">vinicius</span>
+                            <span className="text-text-muted">.tech</span>
+                        </a>
 
                     {/* Desktop Links */}
                     <ul className="hidden items-center gap-8 md:flex">

@@ -5,7 +5,7 @@ import { FiBookOpen, FiAward } from 'react-icons/fi';
 import { useI18n, type TranslationKey } from '../i18n';
 
 const expEntries = [
-    { yearKey: null, year: 'Mar 2025 – Present', titleKey: 'exp.hyland.title' as const, company: 'Hyland Software', descKey: 'exp.hyland.desc' as const, tags: ['Cloud Support', 'Troubleshooting', 'Root Cause Analysis', 'Enterprise Software'] },
+    { yearKey: null, year: 'Mar 2025 – Feb 2026', titleKey: 'exp.hyland.title' as const, company: 'Hyland Software', descKey: 'exp.hyland.desc' as const, tags: ['Cloud Support', 'Troubleshooting', 'Root Cause Analysis', 'Enterprise Software'] },
     { yearKey: null, year: 'Late 2023 – Present', titleKey: 'exp.techne.title' as const, company: 'Téchne (techneia.com.br)', descKey: 'exp.techne.desc' as const, tags: ['JavaScript', 'Supabase', 'LLM', 'Stripe', 'SaaS', 'Entrepreneurship'] },
     { yearKey: null, year: 'Aug 2024 – Dec 2024', titleKey: 'exp.outlier.title' as const, company: 'Outlier AI (Freelance)', descKey: 'exp.outlier.desc' as const, tags: ['AI/ML', 'Prompt Engineering', 'Data Quality', 'Freelance'] },
     { yearKey: null, year: 'Mar 2023 – Mar 2025', titleKey: 'exp.hapvida.title' as const, company: 'Hapvida Notredame Intermédica', descKey: 'exp.hapvida.desc' as const, tags: ['IT Support', 'Helpdesk', 'Asset Management', 'Training', 'Reporting'] },

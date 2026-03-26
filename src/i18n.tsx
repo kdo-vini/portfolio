@@ -20,12 +20,12 @@ const dict = {
         pt: 'mas pode me chamar de Vini.',
     },
     'hero.description': {
-        en: "I'm a Support Engineer, part-time Developer-Tech Founder, who loves turning ideas into products that actually work. Currently building cool stuff at Téchne and solving enterprise challenges at Hyland Software.",
-        pt: 'Sou Analista de Suporte Enterprise, Desenvolvedor-Fundador Tech em tempo parcial, que ama transformar ideias em produtos que realmente funcionam. Atualmente construindo coisas legais na Téchne e resolvendo desafios empresariais na Hyland Software.',
+        en: "I'm a Support Engineer & Tech Founder who loves turning ideas into products that actually work. Currently building innovative solutions at Téchne and actively seeking new challenges to make an impact.",
+        pt: 'Sou Analista de Suporte Enterprise e Fundador Tech que ama transformar ideias em produtos que realmente funcionam. Atualmente construindo soluções inovadoras na Téchne e procurando ativamente por novos desafios para gerar impacto.',
     },
     'hero.cta1': { en: 'See What I Build', pt: 'Veja o Que Eu Construo' },
     'hero.cta2': { en: "Let's Chat", pt: 'Bora Conversar' },
-    'hero.role1': { en: 'Cloud Support Analyst @ Hyland', pt: 'Analista de Suporte Cloud @ Hyland' },
+    'hero.role1': { en: 'Actively Seeking New Challenges', pt: 'Procurando Novos Desafios' },
     'hero.role2': { en: 'Founder & Dev @ Téchne', pt: 'Fundador & Dev @ Téchne' },
     'hero.role3': { en: 'Building SaaS products', pt: 'Construindo produtos SaaS' },
     'hero.role4': { en: 'AI & Automation Enthusiast', pt: 'Entusiasta de IA & Automação' },
@@ -123,12 +123,12 @@ const dict = {
     'about.title': { en: 'About Me', pt: 'Sobre Mim' },
     'about.subtitle': { en: 'The story behind the code.', pt: 'A história por trás do código.' },
     'about.p1': {
-        en: "I'm <strong>Vinicius Nascimento</strong> — a <strong>Technical Support Engineer</strong> at <strong>Hyland Software</strong> and the founder of <a>Téchne</a>, a tech company delivering AI-powered SaaS products and IT support services.",
-        pt: "Sou <strong>Vinicius Nascimento</strong> — um <strong>Engenheiro de Suporte Técnico</strong> na <strong>Hyland Software</strong> e fundador da <a>Téchne</a>, uma empresa de tecnologia que entrega produtos SaaS com IA e serviços de suporte de TI.",
+        en: "I'm <strong>Vinicius Nascimento</strong> — a <strong>Technical Support Engineer</strong> with enterprise experience and founder of <a>Téchne</a>, a tech company delivering AI-powered SaaS products and IT support services. I'm actively seeking new opportunities where I can leverage my technical depth and entrepreneurial mindset.",
+        pt: "Sou <strong>Vinicius Nascimento</strong> — um <strong>Engenheiro de Suporte Técnico</strong> com experiência empresarial e fundador da <a>Téchne</a>, uma empresa de tecnologia que entrega produtos SaaS com IA e serviços de suporte de TI. Estou procurando ativamente por novas oportunidades onde possa aplicar minha profundidade técnica e mentalidade empreendedora.",
     },
     'about.p2': {
-        en: 'At Hyland, I own end-to-end enterprise support cases in cloud and Windows environments — deep troubleshooting with tools like Splunk, Procmon, Event Viewer, and others. At Téchne, I maintain <accent>Téchne Pilot</accent> (an AI chatbot platform for WhatsApp & Instagram) and <accent>Zelo PDV</accent> (a cloud POS system for small businesses) from the ground up.',
-        pt: 'Na Hyland, sou responsável por casos de suporte empresarial de ponta a ponta em ambientes cloud e Windows — troubleshooting profundo com ferramentas como Splunk, Procmon, Event Viewer, e outros. Na Téchne, mantenho o <accent>Téchne Pilot</accent> (plataforma de chatbot IA para WhatsApp & Instagram) e o <accent>Zelo PDV</accent> (sistema de PDV na nuvem para pequenos negócios) do zero.',
+        en: 'Throughout my career, I\'ve owned end-to-end enterprise support cases in cloud and Windows environments — deep troubleshooting with tools like Splunk, Procmon, Event Viewer, and others. At Téchne, I maintain <accent>Téchne Pilot</accent> (an AI chatbot platform for WhatsApp & Instagram) and <accent>Zelo PDV</accent> (a cloud POS system for small businesses) from the ground up. Today, I\'m looking for roles where I can drive technical excellence and scale innovative solutions.',
+        pt: 'Ao longo da minha carreira, fui responsável por casos de suporte empresarial de ponta a ponta em ambientes cloud e Windows — troubleshooting profundo com ferramentas como Splunk, Procmon, Event Viewer, e outros. Na Téchne, mantenho o <accent>Téchne Pilot</accent> (plataforma de chatbot IA para WhatsApp & Instagram) e o <accent>Zelo PDV</accent> (sistema de PDV na nuvem para pequenos negócios) do zero. Hoje, procuro por oportunidades onde possa impulsionar excelência técnica e escalar soluções inovadoras.',
     },
     'about.p3': {
         en: "I hold a degree in <medium>Systems Analysis and Development</medium> from FATEC, and I'm passionate about bridging the gap between technical depth and business impact — whether that means scaling a SaaS product, automating workflows with LLMs, or resolving a critical enterprise support case.",
