@@ -130,7 +130,7 @@ export default function App() {
         <h2>{t('Sobre mim','About me')}</h2>
         <p>{t('Sou o Vini, engenheiro de sistemas e fundador da Diagium. Trabalho há mais de quatro anos com SaaS, suporte e operações de TI. Investigar falhas em produção faz parte de como desenvolvo produtos. Quando a mesma dúvida volta ao suporte, procuro o que posso mudar na interface ou automatizar.', 'I’m Vini, a systems engineer and founder of Diagium. I’ve spent over four years working in SaaS, support and IT operations. Investigating production issues shapes how I build products. When the same question keeps coming back to support, I look for a change to the interface or a task I can automate.')}</p>
         <p>{t('Hoje, meu foco é construir agentes que consultam dados e usam ferramentas. Estudo busca vetorial e geração aumentada por recuperação (RAG). Para decisões como disparar um alerta de estoque, uso regras explícitas.', 'Today I focus on building agents that retrieve data and use tools. I’m exploring vector search and retrieval-augmented generation (RAG). For decisions like when to trigger a stock alert, I use explicit rules.')}</p>
-        <p>{t('Outros projetos incluem o ','My other work includes ')}<a href={github+'/midasAI'}>Midas AI</a>{t(', assistente de finanças pessoais com IA, e o ',', an AI personal finance assistant, and ')}<a href={github+'/opendoors'}>OpenDoors</a>{t(', site com animações de rolagem.',', a website with scroll animations.')}</p>
+        <p>{t('Também criei o ','I also built ')}<a href={github+'/opendoors'}>OpenDoors</a>{t(', um site com animações que acompanham a rolagem.',', a website with scroll-driven animations.')}</p>
       </section>
       <Experience pt={pt}/>
     </main>
