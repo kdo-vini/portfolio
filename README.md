@@ -2,11 +2,11 @@
 
 Personal site of Vinicius Garcia Nascimento, developer and founder at Diagium. It showcases SaaS, applied AI and web projects.
 
-[View the portfolio](https://portfolio-drab-two-83.vercel.app/)
+[View the portfolio](https://viniciusnascimento.vercel.app/)
 
 ## Stack
 
-React, TypeScript, Vite, Tailwind CSS and Framer Motion.
+React, TypeScript, Vite, CSS transitions and animations, Canvas and React Icons.
 
 ## Local development
 
